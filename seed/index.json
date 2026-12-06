@@ -1,0 +1,2739 @@
+{
+  "schemaVersion": 3,
+  "contentVersion": 1,
+  "appliedContentVersion": 1,
+  "meta": {
+    "createdAt": "2026-01-01T00:00:00+08:00",
+    "updatedAt": "2026-01-01T00:00:00+08:00",
+    "builtinUpdatedAt": "2026-05",
+    "packVersion": "2026-05"
+  },
+  "folders": [
+    {
+      "id": "f_paris",
+      "name": "巴黎",
+      "parentId": null,
+      "order": 0,
+      "builtin": true
+    },
+    {
+      "id": "f_sapienza",
+      "name": "萨比恩撒",
+      "parentId": null,
+      "order": 1,
+      "builtin": true
+    },
+    {
+      "id": "f_marrakesh",
+      "name": "马拉喀什",
+      "parentId": null,
+      "order": 2,
+      "builtin": true
+    },
+    {
+      "id": "f_bangkok",
+      "name": "曼谷",
+      "parentId": null,
+      "order": 3,
+      "builtin": true
+    },
+    {
+      "id": "f_colorado",
+      "name": "科罗拉多",
+      "parentId": null,
+      "order": 4,
+      "builtin": true
+    },
+    {
+      "id": "f_hokkaido",
+      "name": "北海道",
+      "parentId": null,
+      "order": 5,
+      "builtin": true
+    },
+    {
+      "id": "f_miami",
+      "name": "迈阿密",
+      "parentId": null,
+      "order": 6,
+      "builtin": true
+    },
+    {
+      "id": "f_santafortuna",
+      "name": "圣福耳图那",
+      "parentId": null,
+      "order": 7,
+      "builtin": true
+    },
+    {
+      "id": "f_mumbai",
+      "name": "孟买",
+      "parentId": null,
+      "order": 8,
+      "builtin": true
+    },
+    {
+      "id": "f_whittleton",
+      "name": "维多顿小溪",
+      "parentId": null,
+      "order": 9,
+      "builtin": true
+    },
+    {
+      "id": "f_ambrose",
+      "name": "安布罗斯岛",
+      "parentId": null,
+      "order": 10,
+      "builtin": true
+    },
+    {
+      "id": "f_sgaill",
+      "name": "萨加尔岛",
+      "parentId": null,
+      "order": 11,
+      "builtin": true
+    },
+    {
+      "id": "f_newyork",
+      "name": "纽约",
+      "parentId": null,
+      "order": 12,
+      "builtin": true
+    },
+    {
+      "id": "f_haven",
+      "name": "海文岛",
+      "parentId": null,
+      "order": 13,
+      "builtin": true
+    },
+    {
+      "id": "f_dubai",
+      "name": "迪拜",
+      "parentId": null,
+      "order": 14,
+      "builtin": true
+    },
+    {
+      "id": "f_dartmoor",
+      "name": "达特穆尔",
+      "parentId": null,
+      "order": 15,
+      "builtin": true
+    },
+    {
+      "id": "f_berlin",
+      "name": "柏林",
+      "parentId": null,
+      "order": 16,
+      "builtin": true
+    },
+    {
+      "id": "f_chongqing",
+      "name": "重庆",
+      "parentId": null,
+      "order": 17,
+      "builtin": true
+    },
+    {
+      "id": "f_mendoza",
+      "name": "门多萨",
+      "parentId": null,
+      "order": 18,
+      "builtin": true
+    },
+    {
+      "id": "f_about",
+      "name": "说明",
+      "parentId": null,
+      "order": 19,
+      "builtin": true
+    }
+  ],
+  "articles": [
+    {
+      "id": "a_paris_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_paris",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_paris_02",
+      "title": "爆发G2",
+      "folderId": "f_paris",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：巴黎，马拉喀什，圣福耳图那，孟买，萨加尔岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_paris_03",
+      "title": "HX-10",
+      "folderId": "f_paris",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_paris_04",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_paris",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_paris_05",
+      "title": "军刀",
+      "folderId": "f_paris",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：巴黎，马拉喀什，萨加尔岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sapienza_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_sapienza",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sapienza_02",
+      "title": "巴尔托利75S",
+      "folderId": "f_sapienza",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，科罗拉多，圣福耳图那，海文岛，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sapienza_03",
+      "title": "HX-10",
+      "folderId": "f_sapienza",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sapienza_04",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_sapienza",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sapienza_05",
+      "title": "巴尔托利12G",
+      "folderId": "f_sapienza",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：萨比恩撒，萨加尔岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sapienza_06",
+      "title": "折叠刀",
+      "folderId": "f_sapienza",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，安布罗斯岛，纽约，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_marrakesh_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_marrakesh",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_marrakesh_02",
+      "title": "恰希克A33",
+      "folderId": "f_marrakesh",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，圣福耳图那，孟买，安布罗斯岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_marrakesh_03",
+      "title": "爆发G1-4/C",
+      "folderId": "f_marrakesh",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，科罗拉多，孟买，维多顿小溪，安布罗斯岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_marrakesh_04",
+      "title": "爆发G1-4",
+      "folderId": "f_marrakesh",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，科罗拉多，孟买，萨加尔岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_marrakesh_05",
+      "title": "爆发G2",
+      "folderId": "f_marrakesh",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：巴黎，马拉喀什，圣福耳图那，孟买，萨加尔岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_marrakesh_06",
+      "title": "HX-10",
+      "folderId": "f_marrakesh",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_marrakesh_07",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_marrakesh",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_marrakesh_08",
+      "title": "军刀",
+      "folderId": "f_marrakesh",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：巴黎，马拉喀什，萨加尔岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_marrakesh_09",
+      "title": "遥控炸弹",
+      "folderId": "f_marrakesh",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：马拉喀什，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_bangkok_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_bangkok",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_bangkok_02",
+      "title": "巴尔托利75S",
+      "folderId": "f_bangkok",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，科罗拉多，圣福耳图那，海文岛，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_bangkok_03",
+      "title": "爆发G2",
+      "folderId": "f_bangkok",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：巴黎，马拉喀什，圣福耳图那，孟买，萨加尔岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_bangkok_04",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_bangkok",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_bangkok_05",
+      "title": "短刀",
+      "folderId": "f_bangkok",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，北海道，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_bangkok_06",
+      "title": "警棍",
+      "folderId": "f_bangkok",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，北海道，纽约，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_bangkok_07",
+      "title": "棒球棍",
+      "folderId": "f_bangkok",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，科罗拉多，北海道，迈阿密，圣福耳图那，孟买，萨加尔岛，海文岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_colorado_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_colorado",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_colorado_02",
+      "title": "巴尔托利75S",
+      "folderId": "f_colorado",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，科罗拉多，圣福耳图那，海文岛，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_colorado_03",
+      "title": "爆发G1-4/C",
+      "folderId": "f_colorado",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，科罗拉多，孟买，维多顿小溪，安布罗斯岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_colorado_04",
+      "title": "爆发G1-4",
+      "folderId": "f_colorado",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，科罗拉多，孟买，萨加尔岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_colorado_05",
+      "title": "爆发G2",
+      "folderId": "f_colorado",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：巴黎，马拉喀什，圣福耳图那，孟买，萨加尔岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_colorado_06",
+      "title": "HX-7",
+      "folderId": "f_colorado",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：科罗拉多，北海道，萨加尔岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_colorado_07",
+      "title": "HX-10",
+      "folderId": "f_colorado",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_colorado_08",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_colorado",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_colorado_09",
+      "title": "棒球棍",
+      "folderId": "f_colorado",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，科罗拉多，北海道，迈阿密，圣福耳图那，孟买，萨加尔岛，海文岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_colorado_10",
+      "title": "现代致命注射器",
+      "folderId": "f_colorado",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：科罗拉多独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 9,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_hokkaido_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_hokkaido",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_hokkaido_02",
+      "title": "HX-7",
+      "folderId": "f_hokkaido",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：科罗拉多，北海道，萨加尔岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_hokkaido_03",
+      "title": "HX-10",
+      "folderId": "f_hokkaido",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_hokkaido_04",
+      "title": "短刀",
+      "folderId": "f_hokkaido",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，北海道，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_hokkaido_05",
+      "title": "警棍",
+      "folderId": "f_hokkaido",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，北海道，纽约，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_hokkaido_06",
+      "title": "棒球棍",
+      "folderId": "f_hokkaido",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，科罗拉多，北海道，迈阿密，圣福耳图那，孟买，萨加尔岛，海文岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_hokkaido_07",
+      "title": "一次性扰频器",
+      "folderId": "f_hokkaido",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：北海道独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_miami_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_miami",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_miami_02",
+      "title": "海克9R",
+      "folderId": "f_miami",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：迈阿密，维多顿小溪，柏林，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_miami_03",
+      "title": "海克9S",
+      "folderId": "f_miami",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：迈阿密，维多顿小溪，重庆",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_miami_04",
+      "title": "HX-10",
+      "folderId": "f_miami",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_miami_05",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_miami",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_miami_06",
+      "title": "棒球棍",
+      "folderId": "f_miami",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，科罗拉多，北海道，迈阿密，圣福耳图那，孟买，萨加尔岛，海文岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_miami_07",
+      "title": "截肢刀",
+      "folderId": "f_miami",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：迈阿密，孟买，圣福耳图那",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_miami_08",
+      "title": "现代镇定剂注射器",
+      "folderId": "f_miami",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：迈阿密，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_santafortuna_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_santafortuna",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_santafortuna_02",
+      "title": "巴尔托利75S",
+      "folderId": "f_santafortuna",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，科罗拉多，圣福耳图那，海文岛，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_santafortuna_03",
+      "title": "恰希克A33",
+      "folderId": "f_santafortuna",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，圣福耳图那，孟买，安布罗斯岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_santafortuna_04",
+      "title": "HX-10",
+      "folderId": "f_santafortuna",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_santafortuna_05",
+      "title": "DAK X2",
+      "folderId": "f_santafortuna",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：圣福耳图那，孟买，维多顿小溪，纽约，安布罗斯岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_santafortuna_06",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_santafortuna",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_santafortuna_07",
+      "title": "棒球棍",
+      "folderId": "f_santafortuna",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，科罗拉多，北海道，迈阿密，圣福耳图那，孟买，萨加尔岛，海文岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_santafortuna_08",
+      "title": "羊角锤",
+      "folderId": "f_santafortuna",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：圣福耳图那，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_santafortuna_09",
+      "title": "小额Merces",
+      "folderId": "f_santafortuna",
+      "tagIds": [
+        "t_07"
+      ],
+      "summary": "覆盖范围：圣福耳图那，纽约，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mumbai_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_mumbai",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mumbai_02",
+      "title": "恰希克A33",
+      "folderId": "f_mumbai",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，圣福耳图那，孟买，安布罗斯岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mumbai_03",
+      "title": "爆发G1-4",
+      "folderId": "f_mumbai",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，科罗拉多，孟买，萨加尔岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mumbai_04",
+      "title": "HX-10",
+      "folderId": "f_mumbai",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mumbai_05",
+      "title": "DAK X2",
+      "folderId": "f_mumbai",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：圣福耳图那，孟买，维多顿小溪，纽约，安布罗斯岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mumbai_06",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_mumbai",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mumbai_07",
+      "title": "巴尔托利猎枪",
+      "folderId": "f_mumbai",
+      "tagIds": [
+        "t_08"
+      ],
+      "summary": "覆盖范围：孟买，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mumbai_08",
+      "title": "棒球棍",
+      "folderId": "f_mumbai",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，科罗拉多，北海道，迈阿密，圣福耳图那，孟买，萨加尔岛，海文岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mumbai_09",
+      "title": "截肢刀",
+      "folderId": "f_mumbai",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：迈阿密，孟买，圣福耳图那",
+      "authorId": "",
+      "authorName": "",
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mumbai_10",
+      "title": "折叠刀",
+      "folderId": "f_mumbai",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，安布罗斯岛，纽约，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 9,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_whittleton_01",
+      "title": "海克9S隐蔽者",
+      "folderId": "f_whittleton",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：维多顿小溪，萨加尔岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_whittleton_02",
+      "title": "巴尔托利75R",
+      "folderId": "f_whittleton",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_whittleton_03",
+      "title": "海克9R",
+      "folderId": "f_whittleton",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：迈阿密，维多顿小溪，柏林，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_whittleton_04",
+      "title": "海克9S",
+      "folderId": "f_whittleton",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：迈阿密，维多顿小溪，重庆",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_whittleton_05",
+      "title": "TAC-4 AR全自动",
+      "folderId": "f_whittleton",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：维多顿小溪独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_whittleton_06",
+      "title": "爆发G1-4/C",
+      "folderId": "f_whittleton",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，科罗拉多，孟买，维多顿小溪，安布罗斯岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_whittleton_07",
+      "title": "HX-7隐蔽者",
+      "folderId": "f_whittleton",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：维多顿小溪，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_whittleton_08",
+      "title": "DAK X2",
+      "folderId": "f_whittleton",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：圣福耳图那，孟买，维多顿小溪，纽约，安布罗斯岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_whittleton_09",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_whittleton",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_whittleton_10",
+      "title": "催吐药丸",
+      "folderId": "f_whittleton",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：维多顿小溪，迪拜",
+      "authorId": "",
+      "authorName": "",
+      "order": 9,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_ambrose_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_ambrose",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_ambrose_02",
+      "title": "恰希克A33",
+      "folderId": "f_ambrose",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，圣福耳图那，孟买，安布罗斯岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_ambrose_03",
+      "title": "爆发G1-4/C",
+      "folderId": "f_ambrose",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，科罗拉多，孟买，维多顿小溪，安布罗斯岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_ambrose_04",
+      "title": "DAK X2隐蔽者",
+      "folderId": "f_ambrose",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：安布罗斯岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_ambrose_05",
+      "title": "HX-10",
+      "folderId": "f_ambrose",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_ambrose_06",
+      "title": "DAK X2",
+      "folderId": "f_ambrose",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：圣福耳图那，孟买，维多顿小溪，纽约，安布罗斯岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_ambrose_07",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_ambrose",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_ambrose_08",
+      "title": "巴尔托利12G短筒型H",
+      "folderId": "f_ambrose",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：安布罗斯岛独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_ambrose_09",
+      "title": "折叠刀",
+      "folderId": "f_ambrose",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，安布罗斯岛，纽约，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_ambrose_10",
+      "title": "油罐",
+      "folderId": "f_ambrose",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：安布罗斯岛独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 9,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_01",
+      "title": "海克9S隐蔽者",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：维多顿小溪，萨加尔岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_02",
+      "title": "巴尔托利75R",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_03",
+      "title": "爆发G1-4",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，科罗拉多，孟买，萨加尔岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_04",
+      "title": "爆发G2",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：巴黎，马拉喀什，圣福耳图那，孟买，萨加尔岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_05",
+      "title": "HX-7",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：科罗拉多，北海道，萨加尔岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_06",
+      "title": "HX-10",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_07",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_08",
+      "title": "巴尔托利12G",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：萨比恩撒，萨加尔岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_09",
+      "title": "武士刀",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨加尔岛独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_10",
+      "title": "葬礼匕首",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨加尔岛独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 9,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_11",
+      "title": "锤棍",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨加尔岛独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 10,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_12",
+      "title": "包皮环切刀",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨加尔岛独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 11,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_13",
+      "title": "工兵斧",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨加尔岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 12,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_14",
+      "title": "军刀",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：巴黎，马拉喀什，萨加尔岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 13,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_15",
+      "title": "棒球棍",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，科罗拉多，北海道，迈阿密，圣福耳图那，孟买，萨加尔岛，海文岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 14,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_sgaill_16",
+      "title": "氯仿瓶",
+      "folderId": "f_sgaill",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：萨加尔岛，纽约，重庆",
+      "authorId": "",
+      "authorName": "",
+      "order": 15,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_02",
+      "title": "HX-7",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：科罗拉多，北海道，萨加尔岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_03",
+      "title": "DAK X2",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：圣福耳图那，孟买，维多顿小溪，纽约，安布罗斯岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_04",
+      "title": "黄金短筒巴尔托利12G",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：纽约独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_05",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_06",
+      "title": "短刀",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，北海道，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_07",
+      "title": "羊角锤",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：圣福耳图那，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_08",
+      "title": "警棍",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，北海道，纽约，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_09",
+      "title": "折叠刀",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，安布罗斯岛，纽约，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_10",
+      "title": "氯仿瓶",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：萨加尔岛，纽约，重庆",
+      "authorId": "",
+      "authorName": "",
+      "order": 9,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_11",
+      "title": "大额Merces",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_07"
+      ],
+      "summary": "覆盖范围：纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 10,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_newyork_12",
+      "title": "小额Merces",
+      "folderId": "f_newyork",
+      "tagIds": [
+        "t_07"
+      ],
+      "summary": "覆盖范围：圣福耳图那，纽约，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 11,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_02",
+      "title": "巴尔托利75S",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，科罗拉多，圣福耳图那，海文岛，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_03",
+      "title": "爆发G1-4/C",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，科罗拉多，孟买，维多顿小溪，安布罗斯岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_04",
+      "title": "爆发G2",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：巴黎，马拉喀什，圣福耳图那，孟买，萨加尔岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_05",
+      "title": "HX-10",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_06",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_07",
+      "title": "警棍",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，北海道，纽约，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_08",
+      "title": "折叠刀",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，安布罗斯岛，纽约，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_09",
+      "title": "棒球棍",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，科罗拉多，北海道，迈阿密，圣福耳图那，孟买，萨加尔岛，海文岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_10",
+      "title": "现代催吐注射器",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：海文岛独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 9,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_haven_11",
+      "title": "遥控炸弹",
+      "folderId": "f_haven",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：马拉喀什，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 10,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_dubai_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_dubai",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_dubai_02",
+      "title": "恰希克A33隐蔽者",
+      "folderId": "f_dubai",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：迪拜独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_dubai_03",
+      "title": "DAK DTI",
+      "folderId": "f_dubai",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：迪拜独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_dubai_04",
+      "title": "催吐药丸",
+      "folderId": "f_dubai",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：维多顿小溪，迪拜",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_dartmoor_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_dartmoor",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_dartmoor_02",
+      "title": "HX-10",
+      "folderId": "f_dartmoor",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：巴黎，萨比恩撒，马拉喀什，维多顿小溪，重庆，孟买，安布罗斯岛，萨加尔岛，海文岛，纽约",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_dartmoor_03",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_dartmoor",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_dartmoor_04",
+      "title": "巴尔托利霰弹猎枪",
+      "folderId": "f_dartmoor",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：达特穆尔，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_berlin_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_berlin",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_berlin_02",
+      "title": "海克9R",
+      "folderId": "f_berlin",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：迈阿密，维多顿小溪，柏林，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_berlin_03",
+      "title": "恰希克A33",
+      "folderId": "f_berlin",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：马拉喀什，圣福耳图那，孟买，安布罗斯岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_berlin_04",
+      "title": "短筒巴尔托利12G",
+      "folderId": "f_berlin",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：柏林独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_berlin_05",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_berlin",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_berlin_06",
+      "title": "棒球棍",
+      "folderId": "f_berlin",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：曼谷，科罗拉多，北海道，迈阿密，圣福耳图那，孟买，萨加尔岛，海文岛，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_berlin_07",
+      "title": "现代镇定剂注射器",
+      "folderId": "f_berlin",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：迈阿密，柏林",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_chongqing_01",
+      "title": "巴尔托利75R",
+      "folderId": "f_chongqing",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：除了门多萨，全图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_chongqing_02",
+      "title": "巴尔托利75S",
+      "folderId": "f_chongqing",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，科罗拉多，圣福耳图那，海文岛，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_chongqing_03",
+      "title": "海克9R",
+      "folderId": "f_chongqing",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：迈阿密，维多顿小溪，柏林，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_chongqing_04",
+      "title": "海克9S",
+      "folderId": "f_chongqing",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：迈阿密，维多顿小溪，重庆",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_chongqing_05",
+      "title": "爆发G2",
+      "folderId": "f_chongqing",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：巴黎，马拉喀什，圣福耳图那，孟买，萨加尔岛，海文岛",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_chongqing_06",
+      "title": "ICA猛禽冲锋枪",
+      "folderId": "f_chongqing",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：重庆独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_chongqing_07",
+      "title": "战术巴尔托利12G",
+      "folderId": "f_chongqing",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：除了北海道，迪拜，门多萨，其他地图都有",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_chongqing_08",
+      "title": "氯仿瓶",
+      "folderId": "f_chongqing",
+      "tagIds": [
+        "t_06"
+      ],
+      "summary": "覆盖范围：萨加尔岛，纽约，重庆",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mendoza_01",
+      "title": "海克95隐蔽者",
+      "folderId": "f_mendoza",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：门多萨独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mendoza_02",
+      "title": "巴尔托利75S",
+      "folderId": "f_mendoza",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：萨比恩撒，孟买，科罗拉多，圣福耳图那，海文岛，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mendoza_03",
+      "title": "海克9R",
+      "folderId": "f_mendoza",
+      "tagIds": [
+        "t_01"
+      ],
+      "summary": "覆盖范围：迈阿密，维多顿小溪，柏林，重庆，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mendoza_04",
+      "title": "席格AR552战术型",
+      "folderId": "f_mendoza",
+      "tagIds": [
+        "t_02"
+      ],
+      "summary": "覆盖范围：门多萨独佔",
+      "authorId": "",
+      "authorName": "",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mendoza_05",
+      "title": "HX-7隐蔽者",
+      "folderId": "f_mendoza",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：维多顿小溪，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mendoza_06",
+      "title": "DAK X2隐蔽者",
+      "folderId": "f_mendoza",
+      "tagIds": [
+        "t_03"
+      ],
+      "summary": "覆盖范围：安布罗斯岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 5,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mendoza_07",
+      "title": "巴尔托利霰弹猎枪",
+      "folderId": "f_mendoza",
+      "tagIds": [
+        "t_04"
+      ],
+      "summary": "覆盖范围：达特穆尔，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 6,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mendoza_08",
+      "title": "巴尔托利猎枪",
+      "folderId": "f_mendoza",
+      "tagIds": [
+        "t_08"
+      ],
+      "summary": "覆盖范围：孟买，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 7,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mendoza_09",
+      "title": "工兵斧",
+      "folderId": "f_mendoza",
+      "tagIds": [
+        "t_05"
+      ],
+      "summary": "覆盖范围：萨加尔岛，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 8,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_mendoza_10",
+      "title": "小额Merces",
+      "folderId": "f_mendoza",
+      "tagIds": [
+        "t_07"
+      ],
+      "summary": "覆盖范围：圣福耳图那，纽约，门多萨",
+      "authorId": "",
+      "authorName": "",
+      "order": 9,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    },
+    {
+      "id": "a_about",
+      "title": "使用说明",
+      "folderId": "f_about",
+      "tagIds": [],
+      "summary": "",
+      "authorId": "",
+      "authorName": "",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00+08:00",
+      "updatedAt": "2026-01-01T00:00:00+08:00",
+      "builtin": true
+    }
+  ],
+  "tags": [
+    {
+      "id": "t_01",
+      "name": "手枪",
+      "color": "#7a6bd6",
+      "source": "builtin",
+      "createdAt": "2026-01-01T00:00:00+08:00"
+    },
+    {
+      "id": "t_02",
+      "name": "突击步枪",
+      "color": "#7a6bd6",
+      "source": "builtin",
+      "createdAt": "2026-01-01T00:00:00+08:00"
+    },
+    {
+      "id": "t_03",
+      "name": "冲锋枪",
+      "color": "#7a6bd6",
+      "source": "builtin",
+      "createdAt": "2026-01-01T00:00:00+08:00"
+    },
+    {
+      "id": "t_04",
+      "name": "霰弹枪",
+      "color": "#7a6bd6",
+      "source": "builtin",
+      "createdAt": "2026-01-01T00:00:00+08:00"
+    },
+    {
+      "id": "t_05",
+      "name": "近战",
+      "color": "#7a6bd6",
+      "source": "builtin",
+      "createdAt": "2026-01-01T00:00:00+08:00"
+    },
+    {
+      "id": "t_06",
+      "name": "工具",
+      "color": "#7a6bd6",
+      "source": "builtin",
+      "createdAt": "2026-01-01T00:00:00+08:00"
+    },
+    {
+      "id": "t_07",
+      "name": "其他",
+      "color": "#7a6bd6",
+      "source": "builtin",
+      "createdAt": "2026-01-01T00:00:00+08:00"
+    },
+    {
+      "id": "t_08",
+      "name": "狙击枪",
+      "color": "#7a6bd6",
+      "source": "builtin",
+      "createdAt": "2026-01-01T00:00:00+08:00"
+    }
+  ],
+  "filters": {
+    "groups": [
+      {
+        "key": "hair",
+        "label": "发色",
+        "pick": 1,
+        "match": "exact",
+        "options": [
+          {
+            "key": "BALD",
+            "label": "光头"
+          },
+          {
+            "key": "BLACK",
+            "label": "黑发"
+          },
+          {
+            "key": "GREY",
+            "label": "灰发"
+          },
+          {
+            "key": "RED",
+            "label": "红发"
+          },
+          {
+            "key": "BLONDE",
+            "label": "金发"
+          },
+          {
+            "key": "BROWN",
+            "label": "棕发"
+          }
+        ]
+      },
+      {
+        "key": "features",
+        "label": "外观特征",
+        "pick": 3,
+        "match": "subset",
+        "options": [
+          {
+            "key": "E",
+            "label": "耳环"
+          },
+          {
+            "key": "G",
+            "label": "眼镜"
+          },
+          {
+            "key": "H",
+            "label": "帽子"
+          },
+          {
+            "key": "N",
+            "label": "项链"
+          },
+          {
+            "key": "T",
+            "label": "纹身"
+          }
+        ]
+      }
+    ]
+  },
+  "leaderSets": [],
+  "activeSet": "",
+  "maxSets": 3,
+  "recycle": []
+}

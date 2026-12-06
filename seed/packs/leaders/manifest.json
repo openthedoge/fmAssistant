@@ -1,0 +1,2025 @@
+{
+  "id": "ls_pack",
+  "name": "首领立绘",
+  "version": "2026-05",
+  "createdAt": "2026-01-01T00:00:00+08:00",
+  "updatedAt": "2026-05",
+  "leaders": [
+    {
+      "id": "l_001a",
+      "name": "Angel",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_001a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_001b",
+      "name": "Angel",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_001b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_001c",
+      "name": "Angel",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_001c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_001d",
+      "name": "Angel",
+      "hair": "BALD",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_001d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_002a",
+      "name": "Gonzales",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_002a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_002b",
+      "name": "Gonzales",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_002b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_002c",
+      "name": "Gonzales",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_002c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_002d",
+      "name": "Gonzales",
+      "hair": "BALD",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_002d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_003",
+      "name": "Hugo",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_003.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_004",
+      "name": "Yvonne",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_004.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_005a",
+      "name": "Morales",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_005a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_005b",
+      "name": "Morales",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_005b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_005c",
+      "name": "Morales",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_005c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_005d",
+      "name": "Morales",
+      "hair": "BALD",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_005d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_006a",
+      "name": "Stephanie",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_006a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_006b",
+      "name": "Stephanie",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_006b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_006c",
+      "name": "Stephanie",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_006c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_006d",
+      "name": "Stephanie",
+      "hair": "BALD",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_006d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_007",
+      "name": "Mitchell",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_007.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_008",
+      "name": "Sloan",
+      "hair": "BALD",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_008.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_009",
+      "name": "Kirsten",
+      "hair": "BALD",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_009.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_010",
+      "name": "Melvin",
+      "hair": "BALD",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_010.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_011",
+      "name": "Murray",
+      "hair": "BALD",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_011.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_012",
+      "name": "Siabhan",
+      "hair": "BALD",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_012.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_013a",
+      "name": "Achieng",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_013a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_013b",
+      "name": "Achieng",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_013b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_013c",
+      "name": "Achieng",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_013c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_013d",
+      "name": "Achieng",
+      "hair": "BLACK",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_013d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_014a",
+      "name": "Rajat",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_014a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_014b",
+      "name": "Rajat",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_014b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_014c",
+      "name": "Rajat",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_014c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_014d",
+      "name": "Rajat",
+      "hair": "BLACK",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_014d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_015",
+      "name": "Bradley",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_015.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_016",
+      "name": "Patricia",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_016.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_017a",
+      "name": "Navaeh",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_017a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_017b",
+      "name": "Navaeh",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_017b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_017c",
+      "name": "Navaeh",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_017c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_017d",
+      "name": "Navaeh",
+      "hair": "BLACK",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_017d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_018a",
+      "name": "Sidney",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_018a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_018b",
+      "name": "Sidney",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_018b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_018c",
+      "name": "Sidney",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_018c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_018d",
+      "name": "Sidney",
+      "hair": "BLACK",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_018d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_019",
+      "name": "Helen",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_019.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_020",
+      "name": "Paul",
+      "hair": "BLACK",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_020.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_021",
+      "name": "Fiona",
+      "hair": "BLACK",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_021.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_022",
+      "name": "Steven",
+      "hair": "BLACK",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_022.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_023",
+      "name": "Ibrahim",
+      "hair": "BLACK",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_023.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_024",
+      "name": "Lilly",
+      "hair": "BLACK",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_024.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_025a",
+      "name": "Lisa",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_025a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_025b",
+      "name": "Lisa",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_025b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_025c",
+      "name": "Lisa",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_025c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_025d",
+      "name": "Lisa",
+      "hair": "GREY",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_025d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_026a",
+      "name": "Malcolm",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_026a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_026b",
+      "name": "Malcolm",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_026b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_026c",
+      "name": "Malcolm",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_026c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_026d",
+      "name": "Malcolm",
+      "hair": "GREY",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_026d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_027",
+      "name": "Deri",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_027.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_028",
+      "name": "Riko",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_028.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_029a",
+      "name": "Manny",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_029a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_029b",
+      "name": "Manny",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_029b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_029c",
+      "name": "Manny",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_029c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_029d",
+      "name": "Manny",
+      "hair": "GREY",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_029d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_030a",
+      "name": "Petunia",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_030a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_030b",
+      "name": "Petunia",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_030b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_030c",
+      "name": "Petunia",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_030c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_030d",
+      "name": "Petunia",
+      "hair": "GREY",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_030d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_031",
+      "name": "Arun",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_031.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_032",
+      "name": "Tomoko",
+      "hair": "GREY",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_032.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_033",
+      "name": "Gary",
+      "hair": "GREY",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_033.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_034",
+      "name": "Joyce",
+      "hair": "GREY",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_034.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_035",
+      "name": "Mariam",
+      "hair": "GREY",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_035.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_036",
+      "name": "Vincent",
+      "hair": "GREY",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_036.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_037a",
+      "name": "Gabrielle",
+      "hair": "RED",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_037a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_037b",
+      "name": "Gabrielle",
+      "hair": "RED",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_037b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_037c",
+      "name": "Gabrielle",
+      "hair": "RED",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_037c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_037d",
+      "name": "Gabrielle",
+      "hair": "RED",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_037d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_038a",
+      "name": "Nathaniel",
+      "hair": "RED",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_038a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_038b",
+      "name": "Nathaniel",
+      "hair": "RED",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_038b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_038c",
+      "name": "Nathaniel",
+      "hair": "RED",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_038c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_038d",
+      "name": "Nathaniel",
+      "hair": "RED",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_038d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_039",
+      "name": "Gloria",
+      "hair": "RED",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_039.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_040",
+      "name": "Ronnie",
+      "hair": "RED",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_040.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_041a",
+      "name": "Eoin",
+      "hair": "RED",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_041a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_041b",
+      "name": "Eoin",
+      "hair": "RED",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_041b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_041c",
+      "name": "Eoin",
+      "hair": "RED",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_041c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_041d",
+      "name": "Eoin",
+      "hair": "RED",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_041d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_042a",
+      "name": "Ruby",
+      "hair": "RED",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_042a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_042b",
+      "name": "Ruby",
+      "hair": "RED",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_042b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_042c",
+      "name": "Ruby",
+      "hair": "RED",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_042c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_042d",
+      "name": "Ruby",
+      "hair": "RED",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_042d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_043",
+      "name": "Charles",
+      "hair": "RED",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_043.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_044",
+      "name": "Rochelle",
+      "hair": "RED",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_044.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_045",
+      "name": "Chester",
+      "hair": "RED",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_045.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_046",
+      "name": "Willow",
+      "hair": "RED",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_046.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_047",
+      "name": "Alexandra",
+      "hair": "RED",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_047.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_048",
+      "name": "Mack",
+      "hair": "RED",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_048.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_049a",
+      "name": "Antoinette",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_049a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_049b",
+      "name": "Antoinette",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_049b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_049c",
+      "name": "Antoinette",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_049c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_049d",
+      "name": "Antoinette",
+      "hair": "BLONDE",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_049d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_050a",
+      "name": "Howard",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_050a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_050b",
+      "name": "Howard",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_050b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_050c",
+      "name": "Howard",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_050c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_050d",
+      "name": "Howard",
+      "hair": "BLONDE",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_050d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_051",
+      "name": "Anders",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_051.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_052",
+      "name": "Cathy",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_052.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_053a",
+      "name": "Netta",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_053a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_053b",
+      "name": "Netta",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_053b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_053c",
+      "name": "Netta",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_053c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_053d",
+      "name": "Netta",
+      "hair": "BLONDE",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_053d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_054a",
+      "name": "Wendell",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_054a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_054b",
+      "name": "Wendell",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_054b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_054c",
+      "name": "Wendell",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_054c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_054d",
+      "name": "Wendell",
+      "hair": "BLONDE",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_054d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_055",
+      "name": "Roland",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_055.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_056",
+      "name": "Tuesday",
+      "hair": "BLONDE",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_056.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_057",
+      "name": "Curtis",
+      "hair": "BLONDE",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_057.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_058",
+      "name": "Sophie",
+      "hair": "BLONDE",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_058.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_059",
+      "name": "Jefferson",
+      "hair": "BLONDE",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_059.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_060",
+      "name": "Mimi",
+      "hair": "BLONDE",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_060.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_061a",
+      "name": "Dara",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_061a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_061b",
+      "name": "Dara",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_061b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_061c",
+      "name": "Dara",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_061c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_061d",
+      "name": "Dara",
+      "hair": "BROWN",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_061d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_062a",
+      "name": "Rodrigo",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "G",
+        "H"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_062a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_062b",
+      "name": "Rodrigo",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_062b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_062c",
+      "name": "Rodrigo",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_062c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_062d",
+      "name": "Rodrigo",
+      "hair": "BROWN",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_062d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_063",
+      "name": "Bianca",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_063.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_064",
+      "name": "Keenan",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_064.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_065a",
+      "name": "Alfred",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_065a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_065b",
+      "name": "Alfred",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_065b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_065c",
+      "name": "Alfred",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_065c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_065d",
+      "name": "Alfred",
+      "hair": "BROWN",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_065d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_066a",
+      "name": "Kyra",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "G",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_066a.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_066b",
+      "name": "Kyra",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "G",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_066b.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_066c",
+      "name": "Kyra",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_066c.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_066d",
+      "name": "Kyra",
+      "hair": "BROWN",
+      "features": [
+        "G",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_066d.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_067",
+      "name": "Cora",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_067.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_068",
+      "name": "Hiram",
+      "hair": "BROWN",
+      "features": [
+        "E",
+        "H",
+        "N"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_068.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_069",
+      "name": "Antonio",
+      "hair": "BROWN",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_069.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_070",
+      "name": "Felicity",
+      "hair": "BROWN",
+      "features": [
+        "G",
+        "H",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_070.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_071",
+      "name": "Tasha",
+      "hair": "BROWN",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_071.jpg"
+      ],
+      "cover": 0
+    },
+    {
+      "id": "l_072",
+      "name": "Zhao",
+      "hair": "BROWN",
+      "features": [
+        "H",
+        "N",
+        "T"
+      ],
+      "images": [
+        "seed/packs/leaders/images/l_072.jpg"
+      ],
+      "cover": 0
+    }
+  ]
+}
